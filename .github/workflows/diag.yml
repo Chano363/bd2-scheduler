@@ -1,0 +1,10 @@
+name: SCHEDULE_DIAGNOSTIC
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "public schedule fired at $(date -u)"
